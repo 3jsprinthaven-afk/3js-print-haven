@@ -158,3 +158,18 @@ button.secondary, .btn-secondary, a.secondary {
 .topbar, .topbar a {
   color: #34404b;
 }
+/* Final homepage readability fix */
+.hero p {
+  color: #46515d !important;
+  opacity: 1 !important;
+}
+
+.hero a:not(.btn-primary) {
+  color: #202124 !important;
+  background: #ffffff !important;
+  border: 1px solid #00AEEF !important;
+}
+
+.hero a.btn-primary {
+  color: #ffffff !important;
+}
