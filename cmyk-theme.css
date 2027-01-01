@@ -265,3 +265,42 @@ footer {
   color: #46515d;
   opacity: 1;
 }
+/* Music section styling */
+#music {
+  background: #f4f8fb;
+  padding: 60px 0;
+}
+
+#music h2 {
+  color: #202124;
+  text-align: center;
+}
+
+.music-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.music-card {
+  background: #ffffff;
+  border: 1px solid #e5edf2;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(22,45,65,.08);
+}
+
+.music-card h3 {
+  color: #202124;
+}
+
+.music-card audio {
+  width: 100%;
+  margin-top: 10px;
+}
+
+@media (max-width: 760px) {
+  .music-grid {
+    grid-template-columns: 1fr;
+  }
+}
