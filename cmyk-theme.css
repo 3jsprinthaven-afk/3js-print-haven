@@ -173,3 +173,95 @@ button.secondary, .btn-secondary, a.secondary {
 .hero a.btn-primary {
   color: #ffffff !important;
 }
+
+
+/* 3J's CMYK Vibrant Website Enhancement */
+
+:root {
+  --cm-cyan: #00AEEF;
+  --cm-magenta: #EC008C;
+  --cm-yellow: #FFD500;
+  --cm-black: #202124;
+}
+
+/* Colorful section backgrounds */
+.hero {
+  background: linear-gradient(135deg, #f0faff, #fff5fb, #fffdf0);
+}
+
+.section {
+  background-color: #ffffff;
+}
+
+/* Vibrant section headings */
+.section-head .eyebrow,
+.eyebrow {
+  color: #009FC7;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* Service cards */
+.service,
+.service-card {
+  border: 1px solid #e5edf3;
+  border-radius: 16px;
+  background: #ffffff;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.service:hover,
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--cm-cyan);
+  box-shadow: 0 12px 28px rgba(0,174,239,.15);
+}
+
+/* Main buttons */
+.btn-primary,
+.btn {
+  background: linear-gradient(110deg, #EC008C, #c90072);
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  font-weight: 700;
+  transition: .25s ease;
+}
+
+.btn-primary:hover,
+.btn:hover {
+  background: linear-gradient(110deg, #009FC7, #0077a8);
+  transform: translateY(-2px);
+}
+
+/* Colorful highlights */
+.hero h1 span,
+.accent {
+  color: #EC008C;
+}
+
+/* Music cards */
+.music-card {
+  border-top: 4px solid var(--cm-magenta);
+  box-shadow: 0 8px 25px rgba(22,45,65,.08);
+}
+
+/* Navigation hover */
+nav a:hover {
+  color: var(--cm-magenta);
+}
+
+/* Footer */
+footer {
+  background: #202124;
+  color: #ffffff;
+}
+
+/* Readability */
+.hero p,
+.about p,
+.contact p,
+.service-card p {
+  color: #46515d;
+  opacity: 1;
+}
