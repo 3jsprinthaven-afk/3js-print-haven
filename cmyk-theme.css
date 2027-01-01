@@ -125,3 +125,36 @@ audio { width: 100%; accent-color: var(--cmyk-magenta); }
   h1 { line-height: 1.08; }
   .card, .service-card, .gallery-item, .product-card { border-radius: 16px; }
 }
+
+
+/* Readability and contrast refinements */
+body, p, li, .hero p, .about p, .contact p, .service-card p {
+  color: #46515d;
+}
+.hero p, .hero-grid p, .hero-content p {
+  color: #46515d !important;
+  opacity: 1 !important;
+}
+.hero h1 span, .hero h1 .accent {
+  color: var(--cmyk-magenta);
+}
+.eyebrow, .hero .eyebrow {
+  color: #087da5;
+}
+.btn-outline, a.btn-outline, .hero a:not(.btn-primary):not(.btn) {
+  color: #202124;
+  border-color: var(--cmyk-cyan);
+}
+.btn-outline:hover, a.btn-outline:hover {
+  color: #fff;
+  background: #007fae;
+}
+button.secondary, .btn-secondary, a.secondary {
+  color: #fff;
+}
+.service-card h3, .card h3, .gallery-item h3 {
+  color: #202124;
+}
+.topbar, .topbar a {
+  color: #34404b;
+}
